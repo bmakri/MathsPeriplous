@@ -83,6 +83,6 @@ Question,Answer
 
 ## Σχετικοί σύνδεσμοι
 
-- [My Maths](https://makrib.sites.sch.gr/)
+- [MathsPeriplous](https://makrib.sites.sch.gr/)
 - [Maths4all – Moodle](https://maths4all.moodiy.online/)
 - [QuizLearn](https://bmakri.github.io/QuizLearn/)
